@@ -1,0 +1,4 @@
+transactions,itemsets_found,apriori_s,fpgrowth_s,speedup
+1000,81,0.029,0.01,3.0
+5000,86,0.14,0.029,4.8
+10000,84,0.278,0.101,2.8

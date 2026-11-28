@@ -1,0 +1,11 @@
+itemset,size,count,support
+bread,1,14,0.7
+milk,1,10,0.5
+butter,1,9,0.45
+eggs,1,7,0.35
+jam,1,5,0.25
+cereal,1,4,0.2
+"bread, butter",2,8,0.4
+"bread, eggs",2,7,0.35
+"bread, milk",2,6,0.3
+"butter, jam",2,4,0.2
